@@ -1,5 +1,9 @@
 ![logo](logo.jpg "Cutcoin logo")
 
+### Website
+
+Find all information and instruments on our official website [cutcoin.org](https://www.cutcoin.org).
+
 ### In short
 
 CUT coin uses the latest advances in cryptography to allow anonymous transactions. Wallet balances, transaction amount, sender and receiver are private by default on our blockchain. Our innovative Proof of Stake consensus is the first in history  to keep the total amount of coins even in staking wallets completely concealed.
