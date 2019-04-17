@@ -1,4 +1,4 @@
-![logo](https://cutcoin.org/images/tild3962-6638-4236-a464-376439383030__main_bg5.jpg "Cutcoin logo")
+![logo](https://cutcoin.org/images/tild6335-3764-4132-b031-313432653734__b6_1920x1080.jpg "Cutcoin logo")
 
 ### Website
 
